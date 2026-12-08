@@ -180,3 +180,5 @@
 @media(max-width:1000px){.news-page--premium .news-lt-mini{grid-template-columns:1fr;gap:15px}.news-page--premium .news-lt-mini-copy{padding:0}.news-page--premium .news-lt-mini-images span{font-size:9px}}
 @media(max-width:540px){.news-page--premium .news-lt-mini{padding:14px;gap:13px}.news-page--premium .news-lt-mini-images{gap:5px}.news-page--premium .news-lt-mini-images span{font-size:7px;padding:7px 4px}.news-page--premium .news-lt-mini-copy p{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.news-page--premium .news-lt-mini-read,.news-page--premium .news-lt-mini-images>a{transition:none!important}}
+
+.news-page--premium .news-article-media img[src*="gps-camionero-portada"],.news-page--premium .news-featured-media img[src*="gps-camionero-portada"],.news-page--premium .news-card img[src*="gps-camionero-portada"]{object-fit:contain;object-position:center;filter:none;transform:none!important}

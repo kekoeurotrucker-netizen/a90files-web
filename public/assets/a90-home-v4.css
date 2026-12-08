@@ -455,3 +455,5 @@ body.home.a90-home-v4{display:block;min-height:100vh;overflow-x:hidden!important
 .home.a90-home-v4 .a90-feature-slide--metal-gear .a90-feature-image{background:#061422}
 .home.a90-home-v4 .a90-feature-slide--metal-gear .a90-feature-image img{object-fit:contain;object-position:center;filter:none}
 .home.a90-home-v4 .a90-feature-slide--metal-gear .a90-hero-icon{object-fit:cover;object-position:center;border-radius:7px}
+
+.home.a90-home-v4 .a90-feature-image img[src*="gps-camionero-portada"]{object-fit:contain;object-position:center;filter:none}.home.a90-home-v4 .a90-feature-image:has(img[src*="gps-camionero-portada"]):hover img{transform:none}

@@ -27,6 +27,8 @@ const icons={
  '/novedades/surviving-the-fallout/':'/assets/home-modules/games-banner.webp'
 };
 const projectLinks={
+ "/novedades/gps-camionero-primeras-pruebas-carretera/":"/software/gps-camionero/",
+ "/novedades/metal-gear-msx2-fase-final-integracion-windows/":"/juegos/metal-gear-msx2/",
  '/novedades/fuera-de-registro-diario-ia-premiere/':'/proyectos/fuera-de-registro/',
  '/novedades/marea-studio-1-3-28-1-3-29-hotfix/':'/software/marea-studio/',
  '/novedades/vaultpool-3-0-11-multinube-espacio-gratis-windows/':'/descargas/#vaultpool',

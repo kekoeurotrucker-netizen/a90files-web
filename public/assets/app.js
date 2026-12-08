@@ -13,6 +13,10 @@ addStylesheet('/assets/header-velocity.css?v=20261009-gradient-nav-1');
 addStylesheet('/assets/staff-notifications.css?v=20261005-1');
 
 const softwareProjects=[
+  {"href": "/software/gps-camionero/", "name": "GPS Camionero", "meta": "Navegación HGV y tacógrafo · Pruebas en carretera", "icon": "/assets/new-projects/gps-camionero.svg", "key": "gps-camionero"},
+  {"href": "/software/pilot-station-mods/", "name": "Pilot Station Mods", "meta": "Personalización y control · En desarrollo", "icon": "/assets/new-projects/pilot-station-mods.svg", "key": "pilot-station-mods"},
+  {"href": "/software/vaultpool-android/", "name": "VaultPool Android", "meta": "Almacenamiento multinube móvil · En desarrollo", "icon": "/assets/vaultpool/vaultpool-icon-20261005.png", "key": "vaultpool-android"},
+
   {href:'/software/vaultpool/',name:'VaultPool Storage',meta:'Multinube local · Windows',icon:'/assets/vaultpool/vaultpool-icon-20261005.png?v=1',key:'vaultpool'},
   {href:'/software/autominer/',name:'AutoMiner',meta:'Minería adaptativa · Próximamente',icon:'/assets/autominer/autominer-icon.webp',key:'autominer'},
   {href:'/software/pilot-station/',name:'Pilot Station',meta:'Inicio de Windows · Prototipo funcional',icon:'/assets/pilot-station/pilot-station-official-icon.png',key:'pilot-station'},
@@ -20,6 +24,9 @@ const softwareProjects=[
   {href:'/software/marea-studio/',name:'Marea Studio',meta:'Generación musical local · En desarrollo',icon:'/assets/marea/marea-icon.webp?v=20261005-marea-fixed-2',key:'marea'}
 ];
 const gameProjects=[
+  {"href": "/juegos/metal-gear-msx2/", "name": "Metal Gear MSX2", "meta": "Port y traducción española · Fase final de integración", "icon": "/assets/metal-gear-msx2/metal-gear-msx2-editorial-art.png", "key": "metal-gear-msx2"},
+  {"href": "/juegos/roadtrip-es/", "name": "RoadTrip-ES", "meta": "Port y traducción española · En desarrollo", "icon": "/assets/roadtrip-es/roadtrip-recomp-icon.png", "key": "roadtrip-es"},
+
   {href:'/juegos/project-trucker/',name:'Project Trucker 3D',meta:'Simulación europea · Pre-alpha',icon:'/assets/project-trucker/project-trucker-logo-300.webp',key:'project-trucker'},
   {href:'/juegos/surviving-the-fallout/',name:'Surviving the Fallout',meta:'Supervivencia · Proyecto futuro',icon:'/assets/editorial/surviving-fallout.svg',key:'fallout'}
 ];
