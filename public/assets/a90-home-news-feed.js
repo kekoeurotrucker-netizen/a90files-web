@@ -38,6 +38,7 @@ const projectLinks={
  '/novedades/marea-studio-1-3-26/':'/software/marea-studio/'
 };
 const friendlyHeadlines={
+ '/novedades/metal-gear-msx2-fase-final-integracion-windows/':['Metal Gear MSX2.','La última misión.'],
  '/novedades/gps-camionero-primeras-pruebas-carretera/':['GPS Camionero.','De la cabina al código.'],
  '/novedades/fuera-de-registro-diario-ia-premiere/':['Fuera de Registro.','GPT aprende Premiere.'],
  '/novedades/marea-studio-1-3-28-1-3-29-hotfix/':['Marea 1.3.30.','PyTorch arreglado.'],
