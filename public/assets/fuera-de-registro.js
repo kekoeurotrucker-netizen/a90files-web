@@ -18,3 +18,5 @@
     },{once:true});
   }
 })();
+
+(()=>{for(const button of document.querySelectorAll("[data-fdr-filter]"))button.addEventListener("click",()=>{const section=button.closest("section");for(const b of section.querySelectorAll("[data-fdr-filter]"))b.setAttribute("aria-pressed",String(b===button));for(const c of section.querySelectorAll(".fdr-all-grid .fdr-card"))c.hidden=button.dataset.fdrFilter!=="all"&&c.dataset.kind!==button.dataset.fdrFilter;});})();

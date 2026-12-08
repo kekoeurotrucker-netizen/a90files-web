@@ -42,7 +42,7 @@ const projectLinks={
 const friendlyHeadlines={
  '/novedades/metal-gear-msx2-fase-final-integracion-windows/':['Metal Gear MSX2.','La última misión.'],
  '/novedades/gps-camionero-primeras-pruebas-carretera/':['GPS Camionero.','De la cabina al código.'],
- '/novedades/fuera-de-registro-diario-ia-premiere/':['Fuera de Registro.','GPT aprende Premiere.'],
+ '/novedades/fuera-de-registro-diario-ia-premiere/':['Fuera de Registro.','75 publicaciones.'],
  '/novedades/marea-studio-1-3-28-1-3-29-hotfix/':['Marea 1.3.30.','PyTorch arreglado.'],
  '/novedades/vaultpool-3-0-11-multinube-espacio-gratis-windows/':['VaultPool 3.0.11.','Tus nubes, a mano.'],
  '/novedades/metal-gear-msx2-ingenieria-inversa-descubrimientos/':['Metal Gear (1987).','Descifrándolo al 100 %.'],

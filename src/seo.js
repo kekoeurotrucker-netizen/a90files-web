@@ -146,7 +146,7 @@ function addRelated(html,route){
  return html.replace(/<\/head>/i,css+'</head>');
 }
 function indexableRoute(route){
- return route==='/' || (/^\/(?:software|juegos|novedades|foro|guias|descargas|soporte|canal)(?:\/|$)/.test(route) &&
+ return route==='/' || (/^\/(?:software|juegos|novedades|foro|guias|descargas|soporte|canal|proyectos)(?:\/|$)/.test(route) &&
  !/\/(?:admin|api|assets)\//.test(route));
 }
 export function enhanceSeo(html,pathname,origin=SITE){
