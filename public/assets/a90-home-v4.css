@@ -457,3 +457,6 @@ body.home.a90-home-v4{display:block;min-height:100vh;overflow-x:hidden!important
 .home.a90-home-v4 .a90-feature-slide--metal-gear .a90-hero-icon{object-fit:cover;object-position:center;border-radius:7px}
 
 .home.a90-home-v4 .a90-feature-image img[src*="gps-camionero-portada"]{object-fit:contain;object-position:center;filter:none}.home.a90-home-v4 .a90-feature-image:has(img[src*="gps-camionero-portada"]):hover img{transform:none}
+
+/* Un marco común, conservando el arte original de cada producto. */
+.home.a90-home-v4 .a90-project-tile img{box-sizing:border-box;padding:2px;border:1px solid rgba(81,182,222,.36);border-radius:11px;background:linear-gradient(145deg,#102b40,#07121e);object-fit:contain;box-shadow:0 2px 6px #0005}.home.a90-home-v4 .a90-project-tile:hover img{border-color:#65d8f6}

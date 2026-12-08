@@ -13,13 +13,12 @@ addStylesheet('/assets/header-velocity.css?v=20261009-gradient-nav-1');
 addStylesheet('/assets/staff-notifications.css?v=20261005-1');
 
 const softwareProjects=[
-  {"href": "/software/gps-camionero/", "name": "GPS Camionero", "meta": "Navegación HGV y tacógrafo · Pruebas en carretera", "icon": "/assets/new-projects/gps-camionero.svg", "key": "gps-camionero"},
-  {"href": "/software/pilot-station-mods/", "name": "Pilot Station Mods", "meta": "Personalización y control · En desarrollo", "icon": "/assets/new-projects/pilot-station-mods.svg", "key": "pilot-station-mods"},
+  {"href": "/software/gps-camionero/", "name": "GPS Camionero", "meta": "Navegación HGV y tacógrafo · Pruebas en carretera", "icon": "/assets/gps-camionero/gps-camionero-icon.png", "key": "gps-camionero"},
   {"href": "/software/vaultpool-android/", "name": "VaultPool Android", "meta": "Almacenamiento multinube móvil · En desarrollo", "icon": "/assets/vaultpool/vaultpool-icon-20261005.png", "key": "vaultpool-android"},
 
   {href:'/software/vaultpool/',name:'VaultPool Storage',meta:'Multinube local · Windows',icon:'/assets/vaultpool/vaultpool-icon-20261005.png?v=1',key:'vaultpool'},
   {href:'/software/autominer/',name:'AutoMiner',meta:'Minería adaptativa · Próximamente',icon:'/assets/autominer/autominer-icon.webp',key:'autominer'},
-  {href:'/software/pilot-station/',name:'Pilot Station',meta:'Inicio de Windows · Prototipo funcional',icon:'/assets/pilot-station/pilot-station-official-icon.png',key:'pilot-station'},
+  {href:'/software/pilot-station/',name:'Pilot Station',meta:'Inicio y personalización de Windows · En pruebas',icon:'/assets/pilot-station/pilot-station-official-icon.png',key:'pilot-station'},
   {href:'/software/kookikeeper/',name:'KookiKeeper',meta:'Sesiones de navegador · En desarrollo',icon:'/assets/kookikeeper/icon.webp',key:'kookikeeper'},
   {href:'/software/marea-studio/',name:'Marea Studio',meta:'Generación musical local · En desarrollo',icon:'/assets/marea/marea-icon.webp?v=20261005-marea-fixed-2',key:'marea'}
 ];
