@@ -38,6 +38,7 @@ const projectLinks={
  '/novedades/marea-studio-1-3-26/':'/software/marea-studio/'
 };
 const friendlyHeadlines={
+ '/novedades/gps-camionero-primeras-pruebas-carretera/':['GPS Camionero.','De la cabina al código.'],
  '/novedades/fuera-de-registro-diario-ia-premiere/':['Fuera de Registro.','GPT aprende Premiere.'],
  '/novedades/marea-studio-1-3-28-1-3-29-hotfix/':['Marea 1.3.30.','PyTorch arreglado.'],
  '/novedades/vaultpool-3-0-11-multinube-espacio-gratis-windows/':['VaultPool 3.0.11.','Tus nubes, a mano.'],

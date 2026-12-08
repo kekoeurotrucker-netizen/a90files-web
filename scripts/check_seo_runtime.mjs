@@ -8,7 +8,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../public'
 const base='https://a90files-web.a90files.workers.dev';
 const sitemap=readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const routes=[...sitemap.matchAll(/<loc>https:\/\/a90files-web\.a90files\.workers\.dev(\/[^<]*)<\/loc>/g)].map(match=>match[1]);
-assert.equal(routes.length,39,'Sitemap must list 39 content URLs');
+assert.equal(routes.length,40,'Sitemap must list 40 content URLs');
 let pass=0;
 for(const route of routes){
  const filename=path.join(root,route,'index.html');
