@@ -18,7 +18,7 @@ const icons={
  '/novedades/vaultpool-3-0-11-multinube-espacio-gratis-windows/':'/assets/vaultpool/vaultpool-icon-20261005.png',
  '/novedades/pilot-station/':'/assets/pilot-station/pilot-station-official-icon.png',
  '/novedades/kookikeeper-proximamente-microsoft-store/':'/assets/kookikeeper/icon.webp',
- '/novedades/roadtrip-es-windows-espanol/':'/assets/roadtrip-es/roadtrip-recomp-icon.png',
+ '/novedades/roadtrip-es-windows-espanol/':'/assets/roadtrip-es/roadtrip-es-a90-icon.webp',
  '/novedades/vaultpool-v3-estable-nuevas-nubes/':'/assets/vaultpool/vaultpool-icon-20261005.png',
  '/novedades/metal-gear-msx2-port-windows-espanol/':'/assets/metal-gear-msx2/metal-gear-msx2-editorial-art.png',
  '/novedades/marea-studio-1-3-26/':'/assets/marea/marea-icon.webp',
