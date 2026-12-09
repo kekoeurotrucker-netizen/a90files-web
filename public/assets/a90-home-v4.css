@@ -524,3 +524,13 @@ body.home.a90-home-v4{display:block;min-height:100vh;overflow-x:hidden!important
   .home.a90-home-v4 .topbar-inner>.a90-account-button .a90-account-label{display:none}
   .home.a90-home-v4 .topbar-inner>.a90-account-button{padding-right:7px}
 }
+
+/* Distribute spare desktop width evenly instead of leaving a gap before search. */
+@media(min-width:1500px){
+  .home.a90-home-v4 .topbar .topbar-inner>.nav{
+    flex:1 0 auto;justify-content:space-between;
+  }
+  .home.a90-home-v4 .topbar-inner>.a90-top-tools{
+    flex:0 1 340px;margin-left:0;
+  }
+}
