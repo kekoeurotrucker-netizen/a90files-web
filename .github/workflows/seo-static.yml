@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Check sitemap, robots and canonical metadata
         run: python3 scripts/check_seo.py
       - name: Validate metadata, images, structured data and internal links

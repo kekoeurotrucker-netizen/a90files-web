@@ -463,3 +463,74 @@ body.home.a90-home-v4{display:block;min-height:100vh;overflow-x:hidden!important
 
 /* Keep the editorial monitor fully visible inside the news carousel. */
 .home.a90-home-v4 .a90-feature-image img[src*="diario-editorial-la-palma"]{object-fit:contain;object-position:center;filter:none}.home.a90-home-v4 .a90-feature-image:has(img[src*="diario-editorial-la-palma"]):hover img{transform:none}
+
+/* 2026-12-09 — Header: reserve actual menu width, never paint over Foro.
+   Keep the existing desktop look; use a second navigation row only when needed. */
+.home.a90-home-v4 .topbar{flex:0 0 auto}
+.home.a90-home-v4 .topbar .topbar-inner{
+  height:auto;min-height:68px;display:flex;flex-wrap:wrap;
+  align-items:center;gap:8px 10px;padding-block:10px;
+}
+.home.a90-home-v4 .topbar-inner>.brand{flex:0 0 auto}
+.home.a90-home-v4 .topbar .topbar-inner>.nav{
+  flex:0 0 auto;width:max-content;max-width:100%;
+  margin:0;gap:clamp(2px,.3vw,5px);white-space:nowrap;
+}
+.home.a90-home-v4 .topbar .topbar-inner>.nav>a,
+.home.a90-home-v4 .topbar .topbar-inner>.nav>.software-nav>summary{
+  padding-inline:7px;white-space:nowrap;
+}
+.home.a90-home-v4 .topbar-inner>.a90-top-tools{
+  display:flex;flex:1 1 190px;min-width:190px;max-width:340px;
+  margin:0 0 0 auto;gap:8px;
+}
+.home.a90-home-v4 .a90-top-tools .a90-site-search{
+  flex:1 1 0;min-width:0;
+}
+.home.a90-home-v4 .a90-site-search .a90-search-field{
+  flex:1 1 0;min-width:0;padding-inline:5px;gap:5px;
+}
+.home.a90-home-v4 .a90-search-field input{width:100%;min-width:0}
+.home.a90-home-v4 .a90-site-search>button,
+.home.a90-home-v4 .a90-top-tools .a90-header-guides{flex:0 0 auto}
+.home.a90-home-v4 .topbar-inner>.a90-staff-notify,
+.home.a90-home-v4 .topbar-inner>.a90-account-button,
+.home.a90-home-v4 .topbar-inner>.a90-language-switcher{flex:0 0 auto;margin-left:0}
+.home.a90-home-v4 .topbar-inner>.a90-account-button .a90-account-label{max-width:72px}
+/* On desktop/laptop widths where the complete row cannot fit, keep all nine
+   sections visible in their own centered row and search with account controls. */
+@media(max-width:1499px) and (min-width:901px){
+  .home.a90-home-v4 .topbar .topbar-inner>.nav{
+    order:10;flex:0 0 100%;width:100%;justify-content:center;flex-wrap:wrap;
+    gap:4px 12px;border-top:1px solid rgba(68,147,190,.16);padding-top:7px;
+  }
+  .home.a90-home-v4 .topbar-inner>.a90-top-tools{max-width:420px;flex-basis:240px}
+}
+/* Preserve the native mobile drawer, and keep search accessible on every width. */
+@media(max-width:900px){
+  .home.a90-home-v4 .topbar .topbar-inner>.nav{display:none!important}
+  .home.a90-home-v4 .topbar .topbar-inner>.menu-button{display:block;flex:0 0 auto;margin-left:0}
+  .home.a90-home-v4 .topbar-inner>.a90-top-tools{
+    order:20;flex:0 0 100%;width:100%;max-width:none;min-width:0;margin:0;
+  }
+  .home.a90-home-v4 .topbar-inner>.a90-account-button{margin-left:auto}
+}
+@media(max-width:500px){
+  .home.a90-home-v4 .topbar .topbar-inner{gap:7px;padding-block:8px}
+  .home.a90-home-v4 .topbar-inner>.a90-account-button .a90-account-label{max-width:50px}
+}
+@media(max-width:380px){
+  .home.a90-home-v4 .topbar-inner>.brand .brand-copy small{display:none}
+  .home.a90-home-v4 .topbar-inner>.a90-account-button .a90-account-label{display:none}
+  .home.a90-home-v4 .topbar-inner>.a90-account-button{padding-right:7px}
+}
+
+/* Distribute spare desktop width evenly instead of leaving a gap before search. */
+@media(min-width:1500px){
+  .home.a90-home-v4 .topbar .topbar-inner>.nav{
+    flex:1 0 auto;justify-content:space-between;
+  }
+  .home.a90-home-v4 .topbar-inner>.a90-top-tools{
+    flex:0 1 340px;margin-left:0;
+  }
+}
