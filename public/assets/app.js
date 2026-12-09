@@ -24,7 +24,7 @@ const softwareProjects=[
 ];
 const gameProjects=[
   {"href": "/juegos/metal-gear-msx2/", "name": "Metal Gear MSX2", "meta": "Port y traducción española · Fase final de integración", "icon": "/assets/metal-gear-msx2/metal-gear-msx2-editorial-art.png", "key": "metal-gear-msx2"},
-  {"href": "/juegos/roadtrip-es/", "name": "RoadTrip-ES", "meta": "Port y traducción española · En desarrollo", "icon": "/assets/roadtrip-es/roadtrip-es-emblem.webp", "key": "roadtrip-es"},
+  {"href": "/juegos/roadtrip-es/", "name": "RoadTrip-ES", "meta": "Port y traducción española · En desarrollo", "icon": "/assets/roadtrip-es/roadtrip-es-a90-icon.webp", "key": "roadtrip-es"},
 
   {href:'/juegos/project-trucker/',name:'Project Trucker 3D',meta:'Simulación europea · Pre-alpha',icon:'/assets/project-trucker/project-trucker-logo-300.webp',key:'project-trucker'},
   {href:'/juegos/surviving-the-fallout/',name:'Surviving the Fallout',meta:'Supervivencia · Proyecto futuro',icon:'/assets/editorial/surviving-fallout.svg',key:'fallout'}
