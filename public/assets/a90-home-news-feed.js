@@ -39,6 +39,7 @@ const projectLinks={
  '/novedades/kookikeeper-proximamente-microsoft-store/':'/software/kookikeeper/',
  '/novedades/marea-studio-1-3-26/':'/software/marea-studio/'
 };
+const editorialCovers={ '/novedades/fuera-de-registro-diario-ia-premiere/':'/assets/fuera-de-registro/diario-editorial-la-palma.webp' };
 const friendlyHeadlines={
  '/novedades/metal-gear-msx2-fase-final-integracion-windows/':['Metal Gear MSX2.','La última misión.'],
  '/novedades/gps-camionero-primeras-pruebas-carretera/':['GPS Camionero.','De la cabina al código.'],
@@ -80,7 +81,7 @@ function makeItem(values){
  if(!href||!title||!stamp)return null;
  return {href,title,stamp,date:displayDate(stamp),
   summary:String(values.summary||'').trim(),kicker:String(values.kicker||'').trim(),
-  icon:icons[href]||asset(values.icon),cover:asset(values.cover),
+  icon:icons[href]||asset(values.icon),cover:editorialCovers[href]||asset(values.cover),
   weight:Number(values.weight)||0};
 }
 function fromEditorial(doc){

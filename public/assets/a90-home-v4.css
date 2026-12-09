@@ -460,3 +460,6 @@ body.home.a90-home-v4{display:block;min-height:100vh;overflow-x:hidden!important
 
 /* Un marco común, conservando el arte original de cada producto. */
 .home.a90-home-v4 .a90-project-tile img{box-sizing:border-box;padding:2px;border:1px solid rgba(81,182,222,.36);border-radius:11px;background:linear-gradient(145deg,#102b40,#07121e);object-fit:contain;box-shadow:0 2px 6px #0005}.home.a90-home-v4 .a90-project-tile:hover img{border-color:#65d8f6}
+
+/* Keep the editorial monitor fully visible inside the news carousel. */
+.home.a90-home-v4 .a90-feature-image img[src*="diario-editorial-la-palma"]{object-fit:contain;object-position:center;filter:none}.home.a90-home-v4 .a90-feature-image:has(img[src*="diario-editorial-la-palma"]):hover img{transform:none}
