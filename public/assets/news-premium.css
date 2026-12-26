@@ -182,3 +182,10 @@
 @media(prefers-reduced-motion:reduce){.news-page--premium .news-lt-mini-read,.news-page--premium .news-lt-mini-images>a{transition:none!important}}
 
 .news-page--premium .news-article-media img[src*="gps-camionero-portada"],.news-page--premium .news-featured-media img[src*="gps-camionero-portada"],.news-page--premium .news-card img[src*="gps-camionero-portada"]{object-fit:contain;object-position:center;filter:none;transform:none!important}
+
+/* Preserve the entire Metal Gear launch artwork wherever it appears. */
+.news-page--premium .news-article-hero>.mg-cover{width:100%;height:auto;min-height:0;aspect-ratio:auto;align-self:center;box-sizing:border-box}
+.news-page--premium .news-article-hero>.mg-cover img{position:static;display:block;width:100%;height:auto;max-width:100%;aspect-ratio:auto;object-fit:contain;transform:none!important}
+.news-page--premium .news-featured-media:has(img[src*="metal-gear-msx2-lanzamiento-cover"]){display:block;min-height:0;height:auto;aspect-ratio:16/9;align-self:center;overflow:hidden;background:#071014}
+.news-page--premium .news-featured-media img[src*="metal-gear-msx2-lanzamiento-cover"]{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;filter:none;transform:none!important}
+.news-page--premium .news-featured-media:has(img[src*="metal-gear-msx2-lanzamiento-cover"])::after{display:none}
