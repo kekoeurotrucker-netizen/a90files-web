@@ -534,3 +534,8 @@ body.home.a90-home-v4{display:block;min-height:100vh;overflow-x:hidden!important
     flex:0 1 340px;margin-left:0;
   }
 }
+
+/* Keep the launch poster fully visible in the homepage carousel. */
+.home.a90-home-v4 .a90-feature-image:has(img[src*="metal-gear-msx2-lanzamiento-cover"]){display:grid;place-items:center;background:#061422}
+.home.a90-home-v4 .a90-feature-image img[src*="metal-gear-msx2-lanzamiento-cover"]{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;filter:none;transform:none!important}
+.home.a90-home-v4 .a90-feature-image:has(img[src*="metal-gear-msx2-lanzamiento-cover"])::after{display:none}
